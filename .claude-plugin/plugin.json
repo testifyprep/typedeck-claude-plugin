@@ -1,0 +1,11 @@
+{
+  "name": "typedeck",
+  "description": "Generate professional presentations in Typedeck format. Creates well-structured slide decks with charts, code, diagrams, tables, and more.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Michael Mattioli"
+  },
+  "homepage": "https://typedeck.com",
+  "repository": "https://github.com/mmattioli/typedeck-claude-plugin",
+  "license": "MIT"
+}
