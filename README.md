@@ -55,7 +55,7 @@ Request any built-in theme by name: default, warm, editorial, pastel, pitch, con
 
 ## Links
 
-- [Typedeck](https://typedeck.com) — the macOS presentation app
+- [Typedeck](https://typedeck.app) — the macOS presentation app
 - [Typedeck on the Mac App Store](https://apps.apple.com/app/typedeck)
 
 ## License
